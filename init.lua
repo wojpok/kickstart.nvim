@@ -159,8 +159,13 @@ end
 ---@return string
 local function gh(repo) return 'https://github.com/' .. repo end
 
+-- Expose as global constant for other files
+_G['gh'] = gh
+
 require "components/identation"
 require "components/colorscheme"
+require "components/ui"
+require "components/tree_sitter"
 
 -- The line beneath this is called `modeline`. See `:help modeline`
 -- vim: ts=2 sts=2 sw=2 et
